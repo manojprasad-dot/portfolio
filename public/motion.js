@@ -3,7 +3,6 @@
 (() => {
   const root=document.documentElement;
   const os=matchMedia('(prefers-reduced-motion: reduce)');
-  const fine=matchMedia('(hover:hover) and (pointer:fine)');
   const hub=window.portfolioMotion=new EventTarget();
   const toggle=document.querySelector('.motion-switch');
   let choice;
@@ -127,36 +126,7 @@
   addEventListener('scroll',queue,{passive:true});
   new ResizeObserver(queue).observe(document.body);track();
 
-  // The centre point tracks exactly. Only the two arcs trail the mouse.
-  const cursor=document.getElementById('reticle'), point=cursor.querySelector('b');
-  let x=0,y=0,fx=0,fy=0,raf=0;
-  const disconnect=()=>{
-    root.classList.remove('aiming');cancelAnimationFrame(raf);raf=0;
-  };
-  const position=()=>{
-    const mx=x-fx,my=y-fy;
-    if(Math.abs(mx)+Math.abs(my)<.45){fx=x;fy=y;raf=0}
-    else{fx+=mx*.32;fy+=my*.32;raf=requestAnimationFrame(position)}
-    cursor.style.transform='translate3d('+fx+'px,'+fy+'px,0)';
-    point.style.transform='translate3d('+(x-fx)+'px,'+(y-fy)+'px,0)';
-  };
-  const controls='a,button,summary,.headline,.work-card';
-  addEventListener('pointermove',e=>{
-    if(e.pointerType!=='mouse'||!fine.matches||hub.matches||e.target.closest('input,textarea,dialog')||document.querySelector('dialog[open]')||e.clientX>=root.clientWidth){
-      if(root.classList.contains('aiming'))disconnect();
-      return
-    }
-    x=e.clientX;y=e.clientY;
-    if(!root.classList.contains('aiming')){fx=x;fy=y;root.classList.add('aiming')}
-    cursor.classList.toggle('target',!!e.target.closest(controls));
-    cursor.classList.toggle('grip',!!e.target.closest('#badge'));
-    if(!raf)position();
-  },{passive:true});
-  for(const k of ['blur','pagehide'])addEventListener(k,disconnect);
-  document.documentElement.addEventListener('pointerleave',disconnect);
-  hub.addEventListener('change',disconnect);fine.addEventListener('change',disconnect);
-  document.addEventListener('visibilitychange',disconnect);
-  for(const el of document.querySelectorAll('dialog'))new MutationObserver(disconnect).observe(el,{attributes:true,attributeFilter:['open']});
+  // Click feedback is independent of the browser-rendered pointer.
   document.addEventListener('pointerdown',e=>{
     if(e.button!==0||hub.matches)return;
     const host=e.target.closest('dialog')||document.body;

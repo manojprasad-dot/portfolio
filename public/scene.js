@@ -39,7 +39,9 @@
   });
   addEventListener('pointermove',e=>{
     if(e.pointerType!=='mouse'||motion.matches)return;
-    pointerX=e.clientX/innerWidth-.5;pointerY=e.clientY/innerHeight-.5
+    // ResizeObserver already tracks the full-viewport canvas in CSS pixels.
+    const {w,h}=scenes[0];
+    if(w&&h){pointerX=e.clientX/w-.5;pointerY=e.clientY/h-.5}
   },{passive:true});
 
   function frame(now){
