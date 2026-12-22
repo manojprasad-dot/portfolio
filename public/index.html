@@ -1,508 +1,370 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Manoj Prasad A - Cybersecurity Analyst focused on application security, threat detection, and software development.">
-  <title>Manoj Prasad A - Cybersecurity Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="assets/images/logo-removebg-preview.png" type="image/png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#03050a">
+  <meta name="description" content="Manoj Prasad A is a cybersecurity engineering student building tools for threat detection, incident investigation and application security. Explore KovirX, PhishGuard and Hustlefy.">
+  <title>Manoj Prasad A — Cybersecurity Analyst</title>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfilePage",
-    "name": "Manoj Prasad A",
-    "primaryImageOfPage": "https://manojprasad.vercel.app/assets/images/hero-portrait.png",
-    "mainEntity": {
-      "@type": "Person",
-      "name": "Manoj Prasad A",
-      "jobTitle": "Cybersecurity Analyst",
-      "description": "Cybersecurity student with hands-on experience building secure applications, APIs, and real-world security projects. Skilled in Python, backend development, threat detection, and penetration testing.",
-      "url": "https://manojprasad.vercel.app",
-      "sameAs": [
-        "https://github.com/manojprasad-dot",
-        "https://linkedin.com/in/manoj-prasad-92b2322b7"
-      ],
-      "knowsAbout": [
-        "Cybersecurity",
-        "Penetration Testing",
-        "Threat Detection",
-        "Application Security",
-        "API Security",
-        "Python Development"
-      ],
-      "alumniOf": {
-        "@type": "EducationalOrganization",
-        "name": "SRM Valliammai Engineering College"
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Manoj Prasad A",
+        "jobTitle": "Cybersecurity Analyst",
+        "knowsAbout": ["Threat detection", "Digital forensics", "Application security", "Python"],
+        "sameAs": ["https://github.com/manojprasad-dot", "https://www.linkedin.com/in/manoj-prasad-92b2322b7/"]
       }
     }
-  }
   </script>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-mono.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/manoj.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="motion.js" defer></script>
+  <script src="interface.js" defer></script>
+  <script src="lanyard.js" defer></script>
+  <script src="scene.js" defer></script>
 </head>
 <body>
-
-<div class="custom-cursor"></div>
-
-<nav class="navbar" id="navbar">
-  <a href="#" class="nav-logo glitch-hover" style="display: flex; align-items: center;"><img src="assets/images/logo-removebg-preview.png" alt="Manoj logo" style="height: 40px; margin-top: 10px;"></a>
-  <ul class="nav-menu" id="navMenu">
-    <li><a href="#services">Profile</a></li>
-    <li><a href="#cases">Projects</a></li>
-    <li><a href="#stats">Highlights</a></li>
-    <li><a href="#blog">Certifications</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <a href="#contact" class="nav-cta magnetic">Get in touch</a>
-  <div class="nav-hamburger" id="hamburger">
-    <span></span><span></span><span></span>
-  </div>
-</nav>
-
-<section class="hero" id="hero">
-  <div class="hero-bg-orb"></div>
-  <div class="hero-content">
-    <p class="hero-subtitle">Cybersecurity Analyst</p>
-    <h1 class="hero-title">
-      <span class="outline">Manoj</span><br>
-      Prasad A<span class="accent-dot">.</span>
-    </h1>
-    <div class="hero-labels">
-      <span class="hero-label float-anim">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        Phishing Detection
-      </span>
-      <span class="hero-label float-anim">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-        Network Security
-      </span>
-      <span class="hero-label float-anim">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        Artificial Intelligence
-      </span>
-      <span class="hero-label float-anim">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-        Software Development
-      </span>
-    </div>
-    <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-      <a href="#cases" class="hero-cta magnetic">
-        View Projects
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-      </a>
-      <a href="manoj_2_resume.pdf" target="_blank" rel="noopener" class="hero-cta magnetic" style="background: transparent; border: 1px solid var(--accent); box-shadow: none; color: var(--text-primary);">
-        View Resume
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-      </a>
+<div class="atmosphere" aria-hidden="true"><div class="grid"></div><canvas id="landscape"></canvas><div class="shade"></div></div>
+<div id="reticle" aria-hidden="true"><i></i><b></b></div>
+<a class="skip" href="#content">Skip to portfolio</a>
+<header id="mast">
+  <div class="container nav-row">
+    <a class="brand" href="#home" aria-label="Manoj Prasad A, home"><img src="assets/mark.svg" alt="" width="66" height="34"></a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
+      <button class="mobile-terminal" data-terminal><svg class="icon"><use href="assets/ui.svg#term"/></svg> Terminal</button>
+    </nav>
+    <div class="nav-actions">
+      <button type="button" class="motion-switch" aria-label="Pause animations" title="Pause animations" aria-pressed="false"><i></i><i></i><i></i><i></i></button>
+      <a class="resume button glass" href="Manoj-Prasad-A-Resume.pdf" download aria-label="Download résumé as a PDF"><svg class="icon"><use href="assets/ui.svg#file"/></svg>Resume</a>
+      <button class="hamburger" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu"><svg class="icon"><use href="assets/ui.svg#menu"/></svg></button>
     </div>
   </div>
-  <div class="hero-scroll">
-    <span>Scroll</span>
-    <div class="line"></div>
-  </div>
-</section>
-
-<section class="partners">
-  <div class="partners-wrapper">
-    <div class="partners-track">
-      <span class="partner-item"><span class="partner-dot"></span>Wireshark</span>
-      <span class="partner-item"><span class="partner-dot"></span>Burp Suite</span>
-      <span class="partner-item"><span class="partner-dot"></span>Threat Analysis</span>
-      <span class="partner-item"><span class="partner-dot"></span>Network Security</span>
-      <span class="partner-item"><span class="partner-dot"></span>Linux</span>
-      <span class="partner-item"><span class="partner-dot"></span>Python</span>
-      <span class="partner-item"><span class="partner-dot"></span>AI Security</span>
-      <span class="partner-item"><span class="partner-dot"></span>TCP/IP</span>
-      <span class="partner-item"><span class="partner-dot"></span>Wireshark</span>
-      <span class="partner-item"><span class="partner-dot"></span>Burp Suite</span>
-      <span class="partner-item"><span class="partner-dot"></span>Threat Analysis</span>
-      <span class="partner-item"><span class="partner-dot"></span>Network Security</span>
-      <span class="partner-item"><span class="partner-dot"></span>Linux</span>
-      <span class="partner-item"><span class="partner-dot"></span>Python</span>
-      <span class="partner-item"><span class="partner-dot"></span>AI Security</span>
-      <span class="partner-item"><span class="partner-dot"></span>TCP/IP</span>
-    </div>
-  </div>
-</section>
-
-<section class="services section-padding" id="services">
-  <div class="container">
-    <div class="section-header reveal">
-      <p class="section-label">// Profile</p>
-      <h2 class="section-title">PROFILE<br><span class="outline">DETAILS</span></h2>
-    </div>
-
-    <div class="service-item reveal reveal-delay-1">
-      <div class="service-header">
-        <h3>Profile</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
-      </div>
-      <div class="service-body">
-          <div class="service-body-inner">
-            <div class="service-body-text">
-              <p>Cybersecurity student with hands-on experience building secure applications, APIs, and real-world security projects. Skilled in Python, backend development, authentication, vulnerability assessment, and threat detection, with practical exposure to OWASP Top 10 risks, penetration testing tools, and incident response workflows. Strong interest in solving real-world cybersecurity challenges.</p>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+<main id="content">
+  <section id="home" aria-label="Introduction">
+    <div class="container hero-interior">
+      <div class="hero-main">
+        <div class="intro">
+          <div class="status mono"><span></span>Available for work</div>
+          <h1 class="headline" aria-label="Manoj Prasad A">
+            <span class="sr-only">Manoj Prasad A</span>
+            <svg id="wordmark" viewBox="0 0 5410 764" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="ice" x2="0" y2="1">
+                  <stop stop-color="#ffffff"/><stop offset="1" stop-color="#e9f0ff"/>
+                </linearGradient>
+                <pattern id="pixels" width="73" height="73" patternUnits="userSpaceOnUse">
+                  <rect x="3" y="3" width="48" height="48" fill="#88b2ff"/>
+                </pattern>
+                <clipPath id="scanA"><rect y="110" width="5410" height="76"/><rect y="476" width="5410" height="142"/></clipPath>
+                <clipPath id="scanB"><rect y="292" width="5410" height="120"/><rect y="651" width="5410" height="33"/></clipPath>
+                <g id="signature"><text x="15" y="730" textLength="5350" lengthAdjust="spacingAndGlyphs">MANOJ PRASAD A</text></g>
+              </defs>
+              <use class="glyphs" href="#signature" fill="url(#ice)"/>
+              <g clip-path="url(#scanA)"><use class="band-a" href="#signature" fill="#4a7dff"/></g>
+              <g clip-path="url(#scanB)"><use class="band-b" href="#signature" fill="#86a9ff"/></g>
+            </svg>
+          </h1>
+          <div class="signal-line" aria-hidden="true"><i></i></div>
+          <div class="role mono"><span class="prompt" aria-hidden="true">$</span><span id="typed" aria-hidden="true">Cybersecurity Analyst</span><span class="caret" aria-hidden="true"></span><span class="sr-only">Cybersecurity Analyst</span></div>
+          <p class="summary">I build tools that spot phishing, flag suspicious network traffic and help analysts investigate threats.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects"><svg class="icon"><use href="assets/ui.svg#projects"/></svg>View projects</a>
+            <a class="button glass" href="#contact"><svg class="icon"><use href="assets/ui.svg#mail"/></svg>Get in touch</a>
+          </div>
+        </div>
+        <div class="rig">
+          <div class="hanger">
+            <div class="strap" aria-hidden="true">
+              <div class="ribbon"><div class="weave"></div><div class="prints"></div></div>
+              <img class="clasp" src="assets/clasp.svg" width="80" height="101" alt="">
+            </div>
+            <div class="suspension">
+              <button type="button" class="badge" id="badge" aria-label="Flip Manoj’s holographic ID card to see his GitHub QR code" aria-pressed="false">
+                <span class="turn" aria-hidden="true">
+                  <span class="rim thickness-1"></span><span class="rim thickness-2"></span><span class="rim thickness-3"></span>
+                  <span class="pass front">
+                    <span class="aurora"></span>
+                    <span class="guilloche"></span>
+                    <span class="portrait">
+                      <img src="assets/manoj.webp" alt="" width="1254" height="1254" fetchpriority="high" draggable="false">
+                    </span>
+                    <span class="fade"></span>
+                    <span class="markings">
+                      <img src="assets/mark.svg" width="54" height="28" alt="" draggable="false">
+                      <svg class="contactless icon"><use href="assets/ui.svg#card-waves"/></svg>
+                    </span>
+                    <span class="margin-print">MP–CS–2027</span>
+                    <span class="hairline tl"></span><span class="hairline tr"></span>
+                    <span class="pass-text">
+                      <b>Manoj Prasad A</b>
+                      <span class="job">Cybersecurity Analyst</span>
+                    </span>
+                    <span class="pass-footer">
+                      <span class="barcode"></span>
+                      <span class="seal"><svg class="icon"><use href="assets/ui.svg#shield"/></svg></span>
+                    </span>
+                    <span class="foil"></span><span class="lens"></span><span class="slot"></span>
+                  </span>
+                  <span class="pass back">
+                    <span class="aurora"></span>
+                    <span class="guilloche"></span>
+                    <span class="markings">
+                      <img src="assets/mark.svg" width="54" height="28" alt="" draggable="false">
+                      <svg class="contactless icon"><use href="assets/ui.svg#github"/></svg>
+                    </span>
+                    <span class="qr-label">Scan for GitHub</span>
+                    <img class="qr" width="210" height="210" src="assets/github.svg" alt="" draggable="false">
+                    <span class="handle">@manojprasad-dot</span>
+                    <span class="back-foot">Manoj Prasad A <span>MP–CS–2027</span></span>
+                    <span class="foil"></span><span class="lens"></span><span class="slot"></span>
+                  </span>
+                </span>
+              </button>
             </div>
           </div>
+          <p class="flip-hint"><svg class="icon"><use href="assets/ui.svg#drag"/></svg><span>Drag me</span><i></i><span class="tap">Click to flip</span></p>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="social">
+          <a href="https://github.com/manojprasad-dot" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon"><use href="assets/ui.svg#github"/></svg></a>
+          <a href="https://www.linkedin.com/in/manoj-prasad-92b2322b7/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="assets/ui.svg#linkedin"/></svg></a>
+          <a href="mailto:manojprasadannamalai@gmail.com" aria-label="Email Manoj"><svg class="icon"><use href="assets/ui.svg#mail"/></svg></a>
+          <span></span>
+        </div>
+        <a class="scroll mono" href="#about"><span class="mouse"></span>Scroll to explore</a>
+        <button class="open-term" data-terminal aria-label="Open portfolio terminal" aria-keyshortcuts="Control+k Meta+k"><svg class="icon"><use href="assets/ui.svg#term"/></svg>Terminal <kbd>Ctrl K</kbd></button>
       </div>
     </div>
-
-    <div class="service-item reveal reveal-delay-2">
-      <div class="service-header">
-        <h3>Education</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+  </section>
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div>
+        <div class="kicker">Profile</div>
+        <h2>About me<span>.</span></h2>
+        <p class="lead">I’m Manoj, a final-year cybersecurity engineering student in Chennai.</p>
+        <p>I like following the clues behind a security alert, from the structure of a suspicious link to the traffic coming from a device. That’s what led me to build PhishGuard and KovirX.</p>
+        <p class="extra">At SRM Valliammai, I compete in capture the flag events and take part in the Whitehatians Club. I also lead Hustlefy, a platform for finding local work.</p>
+        <div class="history">
+          <div><svg class="icon"><use href="assets/ui.svg#cap"/></svg><div><h3>B.E. in Cybersecurity</h3><p>SRM Valliammai Engineering College</p></div><time>2023 – 2027</time></div>
+          <div><svg class="icon"><use href="assets/ui.svg#work"/></svg><div><h3>Digital Forensic Analyst Intern</h3><p>FDI Labs · AutoDFIR endpoint triage</p></div><time>Jul 2026</time></div>
+        </div>
       </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li><strong>B.E. Cyber Security</strong> - SRM Valliammai Engineering College (2023 - 2027) - 7.24 CGPA</li>
-              <li><strong>XII</strong> - Jeeva Montessori Matric Hr. Sec. School (2023) - 81%</li>
-            </ul>
+      <div class="editor-shell">
+        <div class="editor depth-panel">
+          <div class="editor-title"><svg class="icon"><use href="assets/ui.svg#code"/></svg><span class="mono">~/manoj</span><span class="window-dots" aria-hidden="true"></span></div>
+          <div class="editor-tabs mono" aria-label="Profile files">
+            <button data-file="about" aria-pressed="true">profile.py</button><button data-file="ctf" aria-pressed="false">awards.py</button><button data-file="cert" aria-pressed="false">training.py</button>
           </div>
+          <div class="code-wrap" id="details">
+            <div class="code" aria-live="polite" id="code"></div>
+            <a class="text-link" id="credly" href="https://www.credly.com/badges/62cfddb4-44d3-4c81-b9e9-816869e02a4c" target="_blank" rel="noopener" hidden>View AWS badge on Credly</a>
+          </div>
+          <div class="editor-foot mono"><span>Python</span><span>UTF-8</span></div>
         </div>
       </div>
     </div>
-
-    <div class="service-item reveal reveal-delay-3">
-      <div class="service-header">
-        <h3>Area of Interest</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+  </section>
+  <section class="section" id="skills">
+    <div class="container skills-grid">
+      <div class="model">
+        <canvas id="globe" width="600" height="540" aria-hidden="true"></canvas>
+        <div class="model-lines" aria-hidden="true"></div>
       </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li>Cybersecurity</li>
-              <li>Phishing Detection</li>
-              <li>Artificial Intelligence</li>
-              <li>Network Security</li>
-              <li>Threat Analysis</li>
-              <li>Software Development</li>
-            </ul>
+      <div class="skill-text">
+        <div class="kicker">Toolkit</div>
+        <h2>Technical skills<span>.</span></h2>
+        <div class="skill-options" aria-label="Skill categories">
+          <button data-shape="0" aria-pressed="true">Detection</button><button data-shape="1" aria-pressed="false">App security</button><button data-shape="2" aria-pressed="false">Development</button>
+        </div>
+        <div id="skill-content" class="skill-content" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="projects-title"><div><div class="kicker">Portfolio</div><h2>Selected projects<span>.</span></h2></div>
+        <a href="https://github.com/manojprasad-dot" class="text-link" target="_blank" rel="noopener"><svg class="icon"><use href="assets/ui.svg#github"/></svg>More on GitHub</a>
+      </div>
+      <div class="works">
+        <article class="work-card">
+          <div class="work-picture depth-panel"><img loading="lazy" src="assets/images/kovirx.png" width="1024" height="1024" alt="KovirX security operations dashboard concept"></div>
+          <div class="work-info">
+            <span class="category mono">Threat detection</span>
+            <h3>KovirX</h3>
+            <p>A dashboard for spotting potential botnet traffic, investigating alerts and tracking incidents.</p>
+            <p class="detail">I built the alert queue and incident views so analysts can move from a spike in traffic to the activity behind it. Role-based permissions control who can act on each alert.</p>
+            <ul class="stack mono" aria-label="Technologies"><li>React</li><li>Node.js</li><li>MongoDB</li><li>Docker</li></ul>
+            <button class="study" data-case="kovirx" aria-label="View KovirX project">View project <svg class="icon"><use href="assets/ui.svg#plus"/></svg></button>
           </div>
+        </article>
+        <article class="work-card">
+          <div class="work-picture depth-panel"><img loading="lazy" src="assets/images/phishguard.png" width="1024" height="1024" alt="PhishGuard browser extension illustration"></div>
+          <div class="work-info">
+            <span class="category mono">Browser security</span>
+            <h3>PhishGuard</h3>
+            <p>A Chrome extension that checks URLs for signs of phishing and warns people as they browse.</p>
+            <p class="detail">I trained a Random Forest model to recognise patterns in web addresses. A Flask API handles the checks and records suspicious links for further review.</p>
+            <ul class="stack mono" aria-label="Technologies"><li>Python</li><li>Flask</li><li>JavaScript</li><li>Random Forest</li></ul>
+            <button class="study" data-case="phishguard" aria-label="View PhishGuard project">View project <svg class="icon"><use href="assets/ui.svg#plus"/></svg></button>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-picture depth-panel"><img loading="lazy" src="assets/images/hustlefy.png" width="1024" height="1024" alt="Hustlefy local gig marketplace illustration"></div>
+          <div class="work-info">
+            <span class="category mono">Full-stack development</span>
+            <h3>Hustlefy</h3>
+            <p>A marketplace that matches people with nearby jobs based on their skills and location.</p>
+            <p class="detail">I led the project from its first idea to a working prototype. Employers post tasks, workers find gigs nearby and both can track the job through completion.</p>
+            <ul class="stack mono" aria-label="Technologies"><li>React</li><li>Firebase</li><li>MongoDB</li><li>Capacitor</li></ul>
+            <button class="study" data-case="hustlefy" aria-label="View Hustlefy project">View project <svg class="icon"><use href="assets/ui.svg#plus"/></svg></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="experience" class="section">
+    <div class="container lab-grid">
+      <div class="lab-text">
+        <div class="kicker">Field experience</div>
+        <h2>Digital forensics<span>.</span></h2>
+        <p class="lead">Digital Forensic Analyst Intern at FDI Labs</p>
+        <p class="period mono"><time datetime="2026-07-07">7 July</time> – <time datetime="2026-07-21">21 July 2026</time></p>
+        <p>During my internship I worked on AutoDFIR, a tool that helps an investigator collect evidence from a Windows computer and piece together what happened.</p>
+        <div class="lab-steps" aria-label="AutoDFIR workflow">
+          <button aria-pressed="true" data-phase="0"><svg class="icon"><use href="assets/ui.svg#drive"/></svg>Collect</button>
+          <button aria-pressed="false" data-phase="1"><svg class="icon"><use href="assets/ui.svg#wave"/></svg>Analyse</button>
+          <button aria-pressed="false" data-phase="2"><svg class="icon"><use href="assets/ui.svg#file"/></svg>Report</button>
+        </div>
+        <div id="phase-copy" aria-live="polite">
+          <h3>Preserve the original evidence</h3>
+          <p>I used FTK Imager and dc3dd to make forensic copies of storage media, then compared hashes to check that the copies matched.</p>
+        </div>
+      </div>
+      <div class="specimen" data-active="0" aria-hidden="true">
+        <div class="optic">
+          <div class="stack-3d">
+            <div class="slab plate-base"><div class="etch"></div></div>
+            <div class="slab plate-0"><svg class="icon"><use href="assets/ui.svg#drive"/></svg></div>
+            <div class="slab plate-1"><svg class="icon"><use href="assets/ui.svg#wave"/></svg></div>
+            <div class="slab plate-2"><svg class="icon"><use href="assets/ui.svg#file"/></svg></div>
+          </div>
+        </div>
+        <div class="specimen-label mono">AutoDFIR <span>/</span> <b id="phase-label">Disk imaging</b></div>
+      </div>
+    </div>
+  </section>
+  <section id="awards" class="section">
+    <div class="container">
+      <div class="kicker">Competition results</div>
+      <h2>Capture the flag<span>.</span></h2>
+      <div class="arena">
+        <div class="victory depth-panel">
+          <div class="medal" aria-hidden="true">
+            <svg viewBox="0 0 300 200"><defs>
+              <path id="leaf" d="M0 0Q-22 -6 -24 -32Q-2 -24 0 0Z" fill="currentColor"/>
+              <g id="laurel"><path d="M138 183Q25 146 63 42" fill="none" stroke="currentColor" stroke-width="3"/>
+              <use href="#leaf" transform="translate(60 60) rotate(44)"/>
+              <use href="#leaf" transform="translate(57 83) rotate(8)"/><use href="#leaf" transform="translate(58 95) rotate(75)"/>
+              <use href="#leaf" transform="translate(61 111) rotate(-11)"/><use href="#leaf" transform="translate(69 128) rotate(58)"/>
+              <use href="#leaf" transform="translate(81 144) rotate(-25)"/><use href="#leaf" transform="translate(99 159) rotate(37)"/>
+              <use href="#leaf" transform="translate(115 174) rotate(-46)"/></g>
+            </defs><use href="#laurel"/><use href="#laurel" transform="translate(300 0) scale(-1 1)"/></svg>
+            <strong>1<sup>st</sup></strong>
+          </div>
+          <h3>INFYRA CTF ’25</h3>
+          <p>National winner</p>
+        </div>
+        <div class="rank-list">
+          <div><span class="place">4<sup>th</sup></span><div><h3>0xTi CTF</h3><p>I led my team through a 24-hour national competition at Rajalakshmi Engineering College.</p></div></div>
+          <div><span class="place">5<sup>th</sup></span><div><h3>WTF CTF 3.0</h3><p>Intercollegiate cybersecurity competition</p></div></div>
+        </div>
+      </div>
+      <div class="learn">
+        <div><div class="kicker">Education</div><h2>Training<span>.</span></h2>
+          <p>Courses and practical labs alongside my cybersecurity degree.</p>
+        </div>
+        <div class="courses">
+          <details open><summary>Generative AI Foundations<span>AWS Academy</span></summary>
+            <div><p>I studied how generative models work and how to evaluate their responses.</p><a class="text-link" href="https://www.credly.com/badges/62cfddb4-44d3-4c81-b9e9-816869e02a4c" target="_blank" rel="noopener">View badge on Credly <svg class="icon"><use href="assets/ui.svg#award"/></svg></a></div>
+          </details>
+          <details><summary>Penetration Testing<span>SRM Valliammai Engineering College</span></summary>
+            <div><p>This course gave me hands-on experience assessing application security in a controlled lab and documenting the risks I found.</p></div>
+          </details>
+          <details><summary>Networking<span>Cisco Networking Academy</span></summary>
+            <div><p>I studied IP addressing, routing and how devices exchange data, the foundation for my traffic analysis work in Wireshark.</p></div>
+          </details>
         </div>
       </div>
     </div>
-
-    <div class="service-item reveal">
-      <div class="service-header">
-        <h3>Technical Experience</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+  </section>
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+    <div class="contact-inner">
+      <div class="status mono"><span></span>Available for work</div>
+      <h2>Let’s talk<span>.</span></h2>
+      <p>I’m looking for roles in security operations, threat detection and application security.</p>
+      <div class="address"><a href="mailto:manojprasadannamalai@gmail.com">manojprasadannamalai@gmail.com</a>
+        <button id="copy" aria-label="Copy email address"><svg class="icon"><use href="assets/ui.svg#copy"/></svg></button>
+        <span role="status" id="copied"></span>
       </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li>Built phishing detection and browser security projects with real-time alert workflows.</li>
-              <li>Worked on malicious traffic and botnet detection through network traffic analysis.</li>
-              <li>Applied Python and security tooling in practical cybersecurity project development.</li>
-              <li>Focused on solving real-world security challenges with AI-driven approaches.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="service-item reveal reveal-delay-1">
-      <div class="service-header">
-        <h3>Technical Skills</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
-      </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li><strong>Languages:</strong> Python, HTML/CSS</li>
-              <li><strong>Cybersecurity Tools:</strong> Burp Suite, Nmap, Wireshark</li>
-              <li><strong>Developer Tools:</strong> Git, Docker, VS Code, GitHub</li>
-              <li><strong>Frameworks:</strong> FastAPI, Node.js, Express.js</li>
-              <li><strong>Databases:</strong> MySQL</li>
-              <li><strong>Operating Systems:</strong> Linux (Kali Linux), Windows</li>
-              <li><strong>Security Concepts:</strong> OWASP Top 10, Vulnerability Assessment, Penetration Testing, Threat Detection &amp; Intelligence, Incident Response, Network Security, API Security, Role-Based Access Control (RBAC), Authentication &amp; Authorization, Encryption</li>
-            </ul>
-          </div>
-        </div>
+      <div class="contact-list">
+        <a class="text-link" href="https://www.linkedin.com/in/manoj-prasad-92b2322b7/" target="_blank" rel="noopener"><svg class="icon"><use href="assets/ui.svg#linkedin"/></svg>LinkedIn</a>
+        <a class="text-link" href="https://github.com/manojprasad-dot" target="_blank" rel="noopener"><svg class="icon"><use href="assets/ui.svg#github"/></svg>GitHub</a>
+        <a class="text-link" href="https://wa.me/918778911669" target="_blank" rel="noopener"><svg class="icon"><use href="assets/ui.svg#whatsapp"/></svg>WhatsApp</a>
+        <a class="text-link" href="Manoj-Prasad-A-Resume.pdf" download><svg class="icon"><use href="assets/ui.svg#file"/></svg>Resume</a>
       </div>
     </div>
-
-    <div class="service-item reveal reveal-delay-2">
-      <div class="service-header">
-        <h3>Achievements</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
-      </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li><strong>Winner, INFYRA CTF'25</strong> – National Level Cybersecurity Capture the Flag (CTF) Competition (1st Place)</li>
-              <li><strong>4th Place, 0xTi CTF</strong> – 24-hour National Level Cybersecurity Capture the Flag (CTF) Competition</li>
-              <li><strong>10th Place, Kalachakra CTF</strong> – 24-hour National Cybersecurity Competition (ranked 10th of 250 teams)</li>
-              <li><strong>5th Place, WTF CTF 3.0</strong> – Inter-College Cybersecurity Capture the Flag (CTF) Competition</li>
-              <li><strong>5th Place, OSDHack 2026</strong> – National-level Applied AI &amp; Machine Learning Hackathon</li>
-            </ul>
-          </div>
-        </div>
-      </div>
+    <form id="transmit" class="transmit" aria-labelledby="form-title">
+      <h3 id="form-title" class="mono"><span aria-hidden="true">&gt;</span> Transmit message</h3>
+      <p>Get in touch about a role, a project or a collaboration.</p>
+      <label>Identifier (name)<input required name="sender" autocomplete="name" minlength="2" maxlength="80" placeholder="Your name…" type="text"></label>
+      <label>Return channel (email)<input required name="reply" autocomplete="email" maxlength="180" placeholder="you@example.com" type="email"></label>
+      <label>Payload (message)<textarea name="message" required maxlength="1200" rows="4" placeholder="What’s on your mind…"></textarea></label>
+      <button class="transmit-button" type="submit"><svg class="icon" aria-hidden="true"><use href="assets/ui.svg#send"/></svg>Transmit</button>
+      <p class="send-hint" role="status">Opens your email app for you to review and send.</p>
+      <div class="fallback" hidden><a id="gmail-compose" target="_blank" rel="noopener noreferrer">Open Gmail</a><button type="button" id="draft-copy">Copy message</button></div>
+    </form>
     </div>
+  </section>
+</main>
+<footer><div class="container"><span>© 2026 Manoj Prasad A</span><a href="#home">Back to top</a></div></footer>
 
-    <div class="service-item reveal reveal-delay-3">
-      <div class="service-header">
-        <h3>Leadership &amp; Event Organization</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
-      </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li><strong>Project Lead, Hustlefy</strong> – Led the development of an MSME-registered hyperlocal gig marketplace from idea to prototype.</li>
-              <li><strong>Team Leader, 0xTi CTF</strong> – Led a team during a 24-hour CTF at Rajalakshmi Engineering College.</li>
-              <li><strong>Member, Whitehatians Club</strong> – Active participant in cybersecurity-focused club activities.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="service-item reveal">
-      <div class="service-header">
-        <h3>Languages</h3>
-        <div class="service-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
-      </div>
-      <div class="service-body">
-        <div class="service-body-inner">
-          <div class="service-body-text">
-            <ul>
-              <li>English</li>
-              <li>Tamil</li>
-            </ul>
-          </div>
-        </div>
+<dialog class="panel" id="case-modal" aria-labelledby="case-title">
+  <div class="modal-content">
+    <button class="close" data-close aria-label="Close project"><svg class="icon"><use href="assets/ui.svg#close"/></svg></button>
+    <div class="case-image"><img id="case-image" src="assets/images/kovirx.png" alt="" width="1024" height="1024"></div>
+    <div class="case-description">
+      <div id="case-kind" class="category mono"></div>
+      <h2 id="case-title"></h2>
+      <p id="case-summary"></p>
+      <h3>What I built</h3><ul id="case-features"></ul>
+      <p id="case-stack" class="mono"></p>
+      <div class="actions">
+        <a class="button primary" id="case-demo" target="_blank" rel="noopener"><svg class="icon"><use href="assets/ui.svg#globe"/></svg>Live demo</a>
+        <a class="button glass" id="case-code" target="_blank" rel="noopener"><svg class="icon"><use href="assets/ui.svg#github"/></svg>GitHub</a>
       </div>
     </div>
   </div>
-</section>
-
-<section class="cases section-padding" id="cases">
-  <div class="container">
-    <div class="section-header reveal">
-      <p class="section-label">// Projects</p>
-      <h2 class="section-title"><span class="outline">PROJECT</span><br>HIGHLIGHTS</h2>
-    </div>
-
-    <div class="cases-grid">
-      <div class="case-card spotlight-card reveal">
-        <span class="case-card-num">01</span>
-        <div class="case-card-img"><img src="assets/images/phishguard.png" alt="PhishGuard anti-phishing extension"></div>
-        <div class="case-card-body">
-          <span class="case-card-tag">Phishing Detection</span>
-          <h3 class="case-card-title">PhishGuard - AI-Based Browser Anti-Phishing Extension</h3>
-          <p class="case-card-desc">Developed PhishGuard, an AI-powered browser extension for real-time phishing detection using machine-learning-based URL and webpage analysis with instant security alerts.</p>
-          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-            <a class="case-card-link" href="https://github.com/manojprasad-dot/anti-phishing-detection" target="_blank" rel="noopener" aria-label="View PhishGuard source code on GitHub">View on GitHub</a>
-            <a class="case-card-link" href="https://phishguard26.netlify.app" target="_blank" rel="noopener" aria-label="View PhishGuard live demo website">Live Demo</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="case-card spotlight-card reveal reveal-delay-1">
-        <span class="case-card-num">02</span>
-        <div class="case-card-img"><img src="assets/images/hustlefy.png" alt="Hustlefy job matching platform"></div>
-        <div class="case-card-body">
-          <span class="case-card-tag">Software Development</span>
-          <h3 class="case-card-title">Hustlefy - Job Matching Platform</h3>
-          <p class="case-card-desc">Designed a hyperlocal gig marketplace with a job-matching system that connects workers and employers based on skills and location.</p>
-          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-            <a class="case-card-link" href="https://www.thehustlefy.app/" target="_blank" rel="noopener" aria-label="View Hustlefy live demo website">Live Demo</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="case-card spotlight-card reveal reveal-delay-2">
-        <span class="case-card-num">03</span>
-        <div class="case-card-img"><img src="assets/images/kovirx.png" alt="KovirX cybersecurity and botnet detection platform"></div>
-        <div class="case-card-body">
-          <span class="case-card-tag">Threat Analysis</span>
-          <h3 class="case-card-title">KovirX - Cybersecurity &amp; Botnet Detection Platform</h3>
-          <p class="case-card-desc">Developed an AI-powered cybersecurity platform for real-time botnet and malicious traffic detection with monitoring and alert workflows.</p>
-          <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-            <a class="case-card-link" href="https://kovirx.vercel.app/" target="_blank" rel="noopener" aria-label="View KovirX live demo website">Live Demo</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="stats section-padding" id="stats">
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat-item reveal">
-        <div class="stat-number" data-target="3" data-suffix="+"><span class="count">0</span><span class="plus">+</span></div>
-        <p class="stat-label">Projects Built</p>
-      </div>
-      <div class="stat-item reveal reveal-delay-1">
-        <div class="stat-number" data-target="1" data-suffix="+"><span class="count">0</span><span class="plus">+</span></div>
-        <p class="stat-label">CTF Wins</p>
-      </div>
-      <div class="stat-item reveal reveal-delay-2">
-        <div class="stat-number" data-target="2" data-suffix="+"><span class="count">0</span><span class="plus">+</span></div>
-        <p class="stat-label">Certifications</p>
-      </div>
-      <div class="stat-item reveal reveal-delay-3">
-        <div class="stat-number" data-target="3" data-suffix="+"><span class="count">0</span><span class="plus">+</span></div>
-        <p class="stat-label">CTF Events</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="blog section-padding" id="blog">
-  <div class="container">
-    <div class="section-header reveal">
-      <p class="section-label">// Certifications</p>
-      <h2 class="section-title"><span class="outline">CERTIFICATION</span><br>BADGES</h2>
-    </div>
-
-    <div class="blog-grid">
-      <article class="blog-card reveal spotlight-card">
-        <div class="blog-card-img"><img src="assets/images/cert-pentest.png" alt="Penetration Testing Certification"></div>
-        <div class="blog-card-body">
-          <div class="blog-card-meta">
-            <span>Value Added Course</span>
-            <span>&bull;</span>
-            <span>SRM Valliammai Engineering College</span>
-          </div>
-          <h3 class="blog-card-title">Penetration Testing</h3>
-          <p class="blog-card-excerpt">Vulnerability identification, exploitation methodologies, and hands-on laboratory exercises on network and application penetration testing.</p>
-        </div>
-      </article>
-
-      <article class="blog-card reveal reveal-delay-1 spotlight-card">
-        <div class="blog-card-img"><img src="assets/images/cert-aws-ai.png" alt="Generative AI Foundations Badge"></div>
-        <div class="blog-card-body">
-          <div class="blog-card-meta">
-            <span>Training Badge</span>
-            <span>&bull;</span>
-            <span>AWS Academy Graduate</span>
-          </div>
-          <h3 class="blog-card-title">Generative AI Foundations Training Badge</h3>
-          <p class="blog-card-excerpt">Badge: <a href="https://www.credly.com/badges/62cfddb4-44d3-4c81-b9e9-816869e02a4c" target="_blank" rel="noopener">View credential on Credly</a></p>
-        </div>
-      </article>
-
-      <article class="blog-card reveal reveal-delay-2 spotlight-card">
-        <div class="blog-card-img"><img src="assets/images/cert-networking.png" alt="Networking Certification"></div>
-        <div class="blog-card-body">
-          <div class="blog-card-meta">
-            <span>Academy Course</span>
-            <span>&bull;</span>
-            <span>Cisco Networking Academy</span>
-          </div>
-          <h3 class="blog-card-title">Networking</h3>
-          <p class="blog-card-excerpt">Fundamental networking architectures, IP addressing schemas, protocol suites (TCP/IP, DNS, HTTP/HTTPS), routing, and packet flow analysis.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sandbox section-padding" id="sandbox" style="background: var(--bg-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-  <div class="container">
-    <div class="section-header reveal text-center" style="margin-bottom: 48px;">
-      <p class="section-label" style="text-align: center;">// Sandbox</p>
-      <h2 class="section-title" style="text-align: center;">INTERACTIVE<br><span class="outline">TERMINAL</span></h2>
-      <p class="section-desc" style="max-width: 600px; margin: 24px auto 0; text-align: center; color: var(--text-secondary);">Simulate a vulnerability port scan, monitor firewall logs, or test basic cybersecurity commands. Type <strong>help</strong> to view options.</p>
-    </div>
-    
-    <div class="terminal-window reveal spotlight-card" style="max-width: 768px; margin: 0 auto; border-radius: 12px; border: 1px solid var(--border); background: rgba(0,0,0,0.6); overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.4);">
-      <div class="terminal-header" style="display: flex; justify-content: space-between; align-items: center; background: #161616; padding: 10px 18px; border-bottom: 1px solid rgba(255,255,255,0.05);">
-        <div class="terminal-buttons" style="display: flex; gap: 8px;">
-          <span style="width: 10px; height: 10px; border-radius: 50%; background: #ff5f56; display: inline-block;"></span>
-          <span style="width: 10px; height: 10px; border-radius: 50%; background: #ffbd2e; display: inline-block;"></span>
-          <span style="width: 10px; height: 10px; border-radius: 50%; background: #27c93f; display: inline-block;"></span>
-        </div>
-        <span class="terminal-title" style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted);">manojprasad@cyber-sandbox:~</span>
-        <div style="width: 46px;"></div>
-      </div>
-      <div class="terminal-body" id="terminalBody" style="padding: 24px; font-family: var(--font-mono); font-size: 0.75rem; color: #a9b7c6; height: 280px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; line-height: 1.5; background: rgba(0,0,0,0.3);">
-        <div class="terminal-line" style="color: var(--text-muted);">MANOJ PRASAD CYBERSECURITY SANDBOX [Version 1.0.4]</div>
-        <div class="terminal-line" style="color: var(--text-muted);">(c) 2026 Manoj Prasad. All rights reserved.</div>
-        <div class="terminal-line"></div>
-        <div class="terminal-line">Type 'help' to see the list of available commands.</div>
-        <div class="terminal-line"></div>
-      </div>
-      <form class="terminal-input-container" id="terminalForm" style="display: flex; align-items: center; gap: 8px; padding: 0 24px 24px; background: rgba(0,0,0,0.3);">
-        <span class="terminal-prompt" style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent); white-space: nowrap;">manojprasad@sandbox:~$</span>
-        <input type="text" id="terminalInput" style="flex: 1; background: transparent; border: none; outline: none; font-family: var(--font-mono); font-size: 0.75rem; color: #fff; padding: 0;" autocomplete="off" autofocus placeholder="type commands...">
-      </form>
-    </div>
-  </div>
-</section>
-
-<section class="contact section-padding" id="contact">
-  <div class="container">
-    <div class="reveal">
-      <h2 class="contact-title">LET'S<br><span class="outline">CONNECT</span></h2>
-      <p class="contact-desc">Seeking opportunities to apply technical skills, gain industry experience in cybersecurity, and grow through AI-driven technologies and software development.</p>
-      <div class="contact-details">
-        <a href="mailto:manojprasadannamalai@gmail.com">manojprasadannamalai@gmail.com</a>
-        <a href="tel:+918778911669">+91 8778911669</a>
-        <a href="https://manojprasad.vercel.app" target="_blank" rel="noopener">manojprasad.vercel.app</a>
-        <a href="https://linkedin.com/in/manoj-prasad-92b2322b7" target="_blank" rel="noopener">linkedin.com/in/manoj-prasad-92b2322b7</a>
-        <a href="https://github.com/manojprasad-dot" target="_blank" rel="noopener">github.com/manojprasad-dot</a>
-      </div>
-      <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-        <a href="mailto:manojprasadannamalai@gmail.com" class="contact-btn magnetic">
-          Email Manoj
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <a href="https://wa.me/918778911669" target="_blank" rel="noopener" class="contact-btn magnetic" style="background: #25D366; box-shadow: 0 0 30px rgba(37, 211, 102, 0.35);">
-          WhatsApp
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="contact-orb"></div>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand glitch-hover">
-        <img src="assets/images/logo-removebg-preview.png" alt="Manoj logo" style="height: 50px; margin-bottom: 16px;">
-        <p>Cybersecurity analyst focused on application security, threat detection, software development, and practical security problem-solving.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Navigation</h4>
-        <a href="#services">Profile</a>
-        <a href="#cases">Projects</a>
-        <a href="#stats">Highlights</a>
-        <a href="#blog">Certifications</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <div class="footer-col">
-        <h4>Focus Areas</h4>
-        <a href="#services">Phishing Detection</a>
-        <a href="#services">Artificial Intelligence</a>
-        <a href="#services">Network Security</a>
-        <a href="#services">Threat Analysis</a>
-      </div>
-      <div class="footer-col">
-        <h4>Connect</h4>
-        <a href="https://linkedin.com/in/manoj-prasad-92b2322b7" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/manojprasad-dot" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Manoj Prasad A. All rights reserved.</span>
-      <div class="footer-socials">
-        <a href="https://linkedin.com/in/manoj-prasad-92b2322b7" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
-        <a href="https://github.com/manojprasad-dot" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script src="script.js"></script>
+</dialog>
+<dialog id="terminal" class="panel" aria-label="Interactive portfolio terminal">
+  <div class="editor-title"><svg class="icon"><use href="assets/ui.svg#term"/></svg><span class="mono">manoj@portfolio ~ bash</span><button class="close" data-close aria-label="Close terminal"><svg class="icon"><use href="assets/ui.svg#close"/></svg></button></div>
+  <div id="screen" role="log" aria-label="Command output" class="mono"></div>
+  <form id="command" class="mono">
+    <label for="line">visitor@mp<span> ~ $</span></label>
+    <input id="line" name="line" type="text" autocomplete="off" autocapitalize="off" aria-label="Terminal command" spellcheck="false" maxlength="80" placeholder="Enter a command">
+    <button type="submit">Run</button>
+  </form>
+  <div class="quick-commands mono"><button>help</button><button>whoami</button><button>skills</button><button>projects</button><button>contact</button><button>clear</button></div>
+</dialog>
 </body>
 </html>
