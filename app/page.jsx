@@ -249,7 +249,7 @@ function Terminal() {
       </div>
       <div 
         ref={containerRef}
-        className="h-72 overflow-y-auto p-5 font-mono text-xs text-blue-400 bg-black/40 space-y-1.5 scrollbar-thin scrollbar-thumb-zinc-800"
+        className="h-72 overflow-y-auto p-5 font-mono text-xs text-zinc-400 bg-black/40 space-y-1.5 scrollbar-thin scrollbar-thumb-zinc-800"
       >
         {history.map((line, idx) => (
           <div 
@@ -277,7 +277,7 @@ function Terminal() {
             }}
             className="flex items-center gap-1 mt-2 text-white"
           >
-            <span className="text-blue-400">manojprasad@sandbox:~$</span>
+            <span className="text-zinc-400">manojprasad@sandbox:~$</span>
             <input
               type="text"
               value={input}
@@ -300,10 +300,10 @@ function Terminal() {
 
 export default function HomePage() {
   return (
-    <main className="relative overflow-hidden bg-[#050505] text-white">
+    <main className="premium-shell relative overflow-clip bg-[#080808] text-white">
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-[-8rem] top-24 h-72 w-72 rounded-full bg-blue-500/10 blur-3xl" />
-        <div className="absolute bottom-20 right-[-6rem] h-80 w-80 rounded-full bg-orange-500/10 blur-3xl" />
+        <div className="absolute left-[-8rem] top-24 h-72 w-72 rounded-full bg-zinc-500/10 blur-3xl" />
+        <div className="absolute bottom-20 right-[-6rem] h-80 w-80 rounded-full bg-zinc-500/10 blur-3xl" />
       </div>
 
       <header className="sticky top-0 z-50 border-b border-white/10 bg-black/70 backdrop-blur-xl">
@@ -339,7 +339,7 @@ export default function HomePage() {
             href="/manoj_2_resume.pdf"
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-blue-500/40 bg-blue-500/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-blue-300 transition hover:border-blue-400 hover:bg-blue-500/20"
+            className="inline-flex items-center gap-2 rounded-full border border-zinc-500/40 bg-zinc-500/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-zinc-300 transition hover:border-zinc-400 hover:bg-zinc-500/20"
           >
             View Resume
             <ExternalLink size={14} />
@@ -352,16 +352,16 @@ export default function HomePage() {
         className="mx-auto grid min-h-[calc(100vh-73px)] max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-[1.2fr_0.8fr]"
       >
         <div className="relative z-10">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-blue-200">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-zinc-400/20 bg-zinc-500/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-zinc-200">
             <Shield size={14} />
             Cybersecurity Analyst
           </div>
-          <h1 className="max-w-4xl text-5xl font-black uppercase leading-[0.92] tracking-[-0.04em] text-white md:text-7xl">
-            Cybersecurity,
-            <span className="block bg-gradient-to-r from-blue-300 via-white to-orange-300 bg-clip-text text-transparent">
-              AI, and practical
+          <h1 className="max-w-4xl text-5xl font-medium leading-[0.98] tracking-[-0.065em] text-white md:text-7xl">
+            Manoj Prasad A.
+            <span className="block bg-gradient-to-r from-zinc-300 via-white to-zinc-300 bg-clip-text text-transparent">
+              Cybersecurity, AI,
             </span>
-            software building.
+            and practical software building.
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-zinc-400">{summary}</p>
           <div className="mt-10 flex flex-wrap gap-4">
@@ -376,7 +376,7 @@ export default function HomePage() {
               href="/manoj_2_resume.pdf"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-bold uppercase tracking-[0.18em] text-zinc-200 transition hover:border-orange-400 hover:text-white"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-6 py-3 text-sm font-bold uppercase tracking-[0.18em] text-zinc-200 transition hover:border-zinc-400 hover:text-white"
             >
               Open New Resume
               <ExternalLink size={16} />
@@ -394,9 +394,10 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-md">
-          <div className="absolute inset-0 rounded-[2rem] bg-gradient-to-br from-blue-500/20 via-transparent to-orange-500/20 blur-2xl" />
-          <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.04] p-4 shadow-2xl backdrop-blur">
+        <div className="premium-portrait relative mx-auto w-full max-w-md">
+          <div className="sculpture" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i key={i} style={{ "--ring": i }} />)}</div>
+          <div className="absolute inset-0 rounded-[1.25rem] bg-gradient-to-br from-zinc-500/20 via-transparent to-zinc-500/20 blur-2xl" />
+          <div className="relative overflow-hidden rounded-[1.25rem] border border-white/10 bg-white/[0.04] p-4 shadow-2xl backdrop-blur">
             <div className="mb-4 flex items-center justify-between rounded-2xl border border-white/10 bg-black/40 px-4 py-3">
               <div>
                 <p className="text-xs uppercase tracking-[0.22em] text-zinc-500">
@@ -406,7 +407,7 @@ export default function HomePage() {
                   Cybersecurity + AI
                 </p>
               </div>
-              <BrainCircuit className="text-orange-400" size={24} />
+              <BrainCircuit className="text-zinc-400" size={24} />
             </div>
             <Image
               src="/assets/images/hero-portrait.png"
@@ -425,7 +426,7 @@ export default function HomePage() {
           {highlights.map((item) => (
             <div
               key={item.label}
-              className="rounded-[1.75rem] border border-white/10 bg-white/[0.03] p-6 backdrop-blur"
+              className="rounded-[1.25rem] border border-white/10 bg-white/[0.03] p-6 backdrop-blur"
             >
               <p className="text-4xl font-black text-white">{item.value}</p>
               <p className="mt-2 text-xs uppercase tracking-[0.18em] text-zinc-500">
@@ -441,7 +442,7 @@ export default function HomePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
             About
           </p>
-          <h2 className="mt-3 text-4xl font-black uppercase tracking-[-0.04em] text-white md:text-5xl">
+          <h2 className="mt-3 text-4xl font-semibold tracking-[-0.04em] text-white md:text-5xl">
             Profile built for
             <span className="block text-zinc-500">real-world security work</span>
           </h2>
@@ -450,7 +451,7 @@ export default function HomePage() {
           {profileCards.map((card) => (
             <article
               key={card.title}
-              className="rounded-[2rem] border border-white/10 bg-gradient-to-b from-white/[0.05] to-white/[0.02] p-7"
+              className="rounded-[1.25rem] border border-white/10 bg-gradient-to-b from-white/[0.05] to-white/[0.02] p-7"
             >
               <h3 className="text-2xl font-bold text-white">{card.title}</h3>
               <p className="mt-4 leading-7 text-zinc-400">{card.body}</p>
@@ -464,13 +465,13 @@ export default function HomePage() {
           {education.map((item) => (
             <article
               key={item.title}
-              className="rounded-[2rem] border border-white/10 bg-white/[0.03] p-7"
+              className="rounded-[1.25rem] border border-white/10 bg-white/[0.03] p-7"
             >
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">
                 Education
               </p>
               <h3 className="mt-4 text-2xl font-bold text-white">{item.title}</h3>
-              <p className="mt-2 text-sm uppercase tracking-[0.18em] text-orange-300">
+              <p className="mt-2 text-sm uppercase tracking-[0.18em] text-zinc-300">
                 {item.subtitle}
               </p>
               <div className="mt-6 flex items-center justify-between gap-4 border-t border-white/10 pt-5 text-sm">
@@ -487,7 +488,7 @@ export default function HomePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
             Projects
           </p>
-          <h2 className="mt-3 text-4xl font-black uppercase tracking-[-0.04em] text-white md:text-5xl">
+          <h2 className="mt-3 text-4xl font-semibold tracking-[-0.04em] text-white md:text-5xl">
             Work spanning
             <span className="block text-zinc-500">
               phishing, platforms, and botnet defense
@@ -498,7 +499,7 @@ export default function HomePage() {
           {projects.map((project) => (
             <article
               key={project.title}
-              className="overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.03]"
+              className="overflow-hidden rounded-[1.25rem] border border-white/10 bg-white/[0.03]"
             >
               <Image
                 src={project.image}
@@ -508,11 +509,11 @@ export default function HomePage() {
                 className="h-56 w-full object-cover"
               />
               <div className="p-7">
-                <span className="inline-flex rounded-full border border-blue-400/20 bg-blue-500/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-blue-200">
+                <span className="inline-flex rounded-full border border-zinc-400/20 bg-zinc-500/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-200">
                   {project.tag}
                 </span>
                 <h3 className="mt-4 text-2xl font-bold text-white">{project.title}</h3>
-                <p className="mt-1 text-sm uppercase tracking-[0.18em] text-orange-300">
+                <p className="mt-1 text-sm uppercase tracking-[0.18em] text-zinc-300">
                   {project.subtitle}
                 </p>
                 <p className="mt-4 leading-7 text-zinc-400">{project.description}</p>
@@ -536,7 +537,7 @@ export default function HomePage() {
                         target="_blank"
                         rel="noreferrer"
                         aria-label={`View ${project.title} live demo website`}
-                        className="inline-flex items-center gap-2 rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-orange-400"
+                        className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-semibold text-black transition hover:bg-zinc-400"
                       >
                         Live Demo
                         <ExternalLink size={16} />
@@ -551,11 +552,11 @@ export default function HomePage() {
       </section>
 
       <section id="skills" className="mx-auto max-w-7xl px-6 py-8">
-        <div className="rounded-[2rem] border border-orange-500/20 bg-gradient-to-r from-orange-500/12 via-white/[0.03] to-blue-500/12 p-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-orange-300">
+        <div className="rounded-[1.25rem] border border-zinc-500/20 bg-gradient-to-r from-zinc-500/12 via-white/[0.03] to-zinc-500/12 p-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-300">
             Skills
           </p>
-          <h2 className="mt-3 text-3xl font-black uppercase tracking-[-0.04em] text-white md:text-4xl">
+          <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white md:text-4xl">
             Technical toolkit for hands-on work
           </h2>
           <div className="mt-8 flex flex-wrap gap-3">
@@ -576,7 +577,7 @@ export default function HomePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
             Certifications
           </p>
-          <h2 className="mt-3 text-4xl font-black uppercase tracking-[-0.04em] text-white md:text-5xl">
+          <h2 className="mt-3 text-4xl font-semibold tracking-[-0.04em] text-white md:text-5xl">
             Learning backed by
             <span className="block text-zinc-500">practical upskilling</span>
           </h2>
@@ -585,7 +586,7 @@ export default function HomePage() {
           {certifications.map((item) => (
             <article
               key={item.title}
-              className="overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.03]"
+              className="overflow-hidden rounded-[1.25rem] border border-white/10 bg-white/[0.03]"
             >
               <Image
                 src={item.image}
@@ -595,7 +596,7 @@ export default function HomePage() {
                 className="h-52 w-full object-cover"
               />
               <div className="p-6">
-                <div className="flex items-center gap-2 text-orange-300">
+                <div className="flex items-center gap-2 text-zinc-300">
                   <Award size={16} />
                   <span className="text-xs font-semibold uppercase tracking-[0.18em]">
                     {item.issuer}
@@ -607,7 +608,7 @@ export default function HomePage() {
                     href={item.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue-200 transition hover:text-blue-100"
+                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-zinc-200 transition hover:text-zinc-100"
                   >
                     View Credential
                     <ExternalLink size={14} />
@@ -625,11 +626,11 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-7xl px-6 py-8">
         <div className="grid gap-6 lg:grid-cols-[1.4fr_0.6fr]">
-          <article className="rounded-[2rem] border border-white/10 bg-white/[0.03] p-8">
+          <article className="rounded-[1.25rem] border border-white/10 bg-white/[0.03] p-8">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
               Achievements
             </p>
-            <h2 className="mt-3 text-3xl font-black uppercase tracking-[-0.04em] text-white">
+            <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white">
               Competitive milestones
             </h2>
             <div className="mt-8 space-y-4">
@@ -644,11 +645,11 @@ export default function HomePage() {
             </div>
           </article>
 
-          <article className="rounded-[2rem] border border-white/10 bg-white/[0.03] p-8">
+          <article className="rounded-[1.25rem] border border-white/10 bg-white/[0.03] p-8">
             <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
               Languages
             </p>
-            <h2 className="mt-3 text-3xl font-black uppercase tracking-[-0.04em] text-white">
+            <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white">
               Communication
             </h2>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -666,11 +667,11 @@ export default function HomePage() {
       </section>
 
       <section id="leadership" className="mx-auto max-w-7xl px-6 py-8">
-        <div className="rounded-[2rem] border border-blue-500/20 bg-gradient-to-r from-blue-500/12 via-white/[0.03] to-blue-500/12 p-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-blue-300">
+        <div className="rounded-[1.25rem] border border-zinc-500/20 bg-gradient-to-r from-zinc-500/12 via-white/[0.03] to-zinc-500/12 p-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-300">
             Leadership & Event Organization
           </p>
-          <h2 className="mt-3 text-3xl font-black uppercase tracking-[-0.04em] text-white md:text-4xl">
+          <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white md:text-4xl">
             Initiative & Team Coordination
           </h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
@@ -694,7 +695,7 @@ export default function HomePage() {
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
             Interactive Sandbox
           </p>
-          <h2 className="mt-3 text-4xl font-black uppercase tracking-[-0.04em] text-white md:text-5xl">
+          <h2 className="mt-3 text-4xl font-semibold tracking-[-0.04em] text-white md:text-5xl">
             Cybersecurity Terminal <span className="text-zinc-500">Simulation</span>
           </h2>
           <p className="mt-4 max-w-2xl mx-auto text-sm text-zinc-400">
@@ -705,11 +706,11 @@ export default function HomePage() {
       </section>
 
       <section id="contact" className="mx-auto max-w-7xl px-6 py-20">
-        <div className="rounded-[2rem] border border-white/10 bg-white/[0.03] p-8 md:p-10">
+        <div className="rounded-[1.25rem] border border-white/10 bg-white/[0.03] p-8 md:p-10">
           <p className="text-xs font-semibold uppercase tracking-[0.28em] text-zinc-500">
             Contact
           </p>
-          <h2 className="mt-3 text-4xl font-black uppercase tracking-[-0.04em] text-white md:text-5xl">
+          <h2 className="mt-3 text-4xl font-semibold tracking-[-0.04em] text-white md:text-5xl">
             Ready to collaborate
           </h2>
           <p className="mt-4 max-w-2xl leading-7 text-zinc-400">
@@ -718,17 +719,17 @@ export default function HomePage() {
           <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-5">
             <a
               href="mailto:manojprasadannamalai@gmail.com"
-              className="rounded-2xl border border-white/10 p-5 transition hover:border-orange-400/40"
+              className="rounded-2xl border border-white/10 p-5 transition hover:border-zinc-400/40"
             >
-              <Mail className="text-orange-300" size={18} />
+              <Mail className="text-zinc-300" size={18} />
               <p className="mt-4 text-sm uppercase tracking-[0.18em] text-zinc-500">Email</p>
               <p className="mt-2 text-sm text-white">manojprasadannamalai@gmail.com</p>
             </a>
             <a
               href="tel:+918778911669"
-              className="rounded-2xl border border-white/10 p-5 transition hover:border-orange-400/40"
+              className="rounded-2xl border border-white/10 p-5 transition hover:border-zinc-400/40"
             >
-              <Phone className="text-orange-300" size={18} />
+              <Phone className="text-zinc-300" size={18} />
               <p className="mt-4 text-sm uppercase tracking-[0.18em] text-zinc-500">Phone</p>
               <p className="mt-2 text-sm text-white">+91 8778911669</p>
             </a>
@@ -736,9 +737,9 @@ export default function HomePage() {
               href="https://github.com/manojprasad-dot"
               target="_blank"
               rel="noreferrer"
-              className="rounded-2xl border border-white/10 p-5 transition hover:border-orange-400/40"
+              className="rounded-2xl border border-white/10 p-5 transition hover:border-zinc-400/40"
             >
-              <ArrowRight className="text-orange-300" size={18} />
+              <ArrowRight className="text-zinc-300" size={18} />
               <p className="mt-4 text-sm uppercase tracking-[0.18em] text-zinc-500">GitHub</p>
               <p className="mt-2 text-sm text-white">github.com/manojprasad-dot</p>
             </a>
@@ -746,9 +747,9 @@ export default function HomePage() {
               href="https://linkedin.com/in/manoj-prasad-92b2322b7"
               target="_blank"
               rel="noreferrer"
-              className="rounded-2xl border border-white/10 p-5 transition hover:border-orange-400/40"
+              className="rounded-2xl border border-white/10 p-5 transition hover:border-zinc-400/40"
             >
-              <Trophy className="text-orange-300" size={18} />
+              <Trophy className="text-zinc-300" size={18} />
               <p className="mt-4 text-sm uppercase tracking-[0.18em] text-zinc-500">
                 LinkedIn
               </p>
@@ -758,9 +759,9 @@ export default function HomePage() {
               href="https://manojprasad.vercel.app"
               target="_blank"
               rel="noreferrer"
-              className="rounded-2xl border border-white/10 p-5 transition hover:border-orange-400/40"
+              className="rounded-2xl border border-white/10 p-5 transition hover:border-zinc-400/40"
             >
-              <MapPin className="text-orange-300" size={18} />
+              <MapPin className="text-zinc-300" size={18} />
               <p className="mt-4 text-sm uppercase tracking-[0.18em] text-zinc-500">Website</p>
               <p className="mt-2 text-sm text-white">manojprasad.vercel.app</p>
             </a>
